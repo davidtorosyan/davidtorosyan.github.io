@@ -10,6 +10,7 @@ passport and kindle-cover-screensaver added 2026-12-14.
 |---|---|---|---|
 | Web apps | groove | Personal music map: what you know, what you've barely explored, where to go next (Next.js, Supabase, MusicBrainz/ListenBrainz catalog). Invite-only; private repo, so no source link. | `/groove/` |
 | Web apps | resonate | Singing coach: sing along to sheet music with per-note pitch and timing feedback, play the piano part; tuner, voice-range test. Signs in through Passport. | `/resonate/` |
+| Web apps | lightsky | Choir practice files behind sign-in (PWA, Supabase auth via Passport, private file server). Single-user; private repo, so no source link. | `/lightsky/` |
 | Web apps | passport | Shared sign-in and account approval for the apps on www.jimbo84.com (Supabase Auth, schema `passport`). Private repo, so no source link. | `/passport/` |
 | Web apps (old) | hood | Zoomable jigsaw map for learning LA County neighborhoods: pieces connect only as true geographic neighbors; zoom regions → groups → neighborhoods. | `/hood/` |
 | Web apps (old) | consciousness-map | Phone-first guide to theories of consciousness on the Landscape of Consciousness taxonomy: main quiz, per-category quizzes, adaptive mega quiz, share links, Russian. | `/consciousness-map/` |

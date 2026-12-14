@@ -156,6 +156,15 @@ PROJECTS = {
         ("rect", 248, 162, 264, 310, 0, BG),
         ("rect", 204, 344, 308, 364, 10, BG),
     ],
+    # constellation tracing an eighth note: gold note head, stem, flag
+    "lightsky": [
+        ("line", [(192, 356), (300, 128), (380, 196), (352, 276)], 12, "#9aa3d1"),
+        ("circle", 192, 356, 46, "#f6d27a"),
+        ("circle", 300, 128, 22, "#eef1ff"),
+        ("circle", 380, 196, 18, "#eef1ff"),
+        ("circle", 352, 276, 16, "#eef1ff"),
+        ("circle", 246, 242, 14, "#eef1ff"),
+    ],
     # vinyl record: grooves, label, spindle hole
     "groove": [
         ("circle", 256, 256, 156, "#38bdf8"),
