@@ -14,9 +14,9 @@ python -m http.server 8000
 
 Projects are grouped into `<section class="projects">` blocks in
 `index.html` (web apps, web apps (old), libraries & tools, just for fun,
-userscripts, open source). Every card is a square: three to a row on wide
-screens, two on tablets, one on phones, so keep descriptions to about 160
-characters. Copy an `<article class="card">` block into the right section and
+userscripts, open source). Cards share one height (about 4:3 on wide
+screens): three to a row on wide screens, two on tablets, one on phones. Keep
+descriptions to two or three lines so a card doesn't grow past the others. Copy an `<article class="card">` block into the right section and
 edit the title, description, language, and links. Every link opens in a new
 tab (`target="_blank" rel="noopener"`). Language dot colors are defined in
 `assets/css/style.css` (`.dot-js`, `.dot-ts`, `.dot-py`, ...).

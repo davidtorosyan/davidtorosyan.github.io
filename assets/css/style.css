@@ -136,7 +136,7 @@ h2 {
   position: relative;
   display: flex;
   flex-direction: column;
-  aspect-ratio: 1 / 1; /* square; a card with more text grows rather than clips */
+  min-height: 13.25rem; /* about 4:3 on wide screens; cards in a row share the tallest height */
   background: var(--surface);
   border: 1px solid var(--border);
   border-radius: 10px;
