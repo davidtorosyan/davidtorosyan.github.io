@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <clipPath id="tile"><rect width="512" height="512" rx="113"/></clipPath>
+  <rect width="512" height="512" rx="113" fill="#0d1117"/>
+  <g clip-path="url(#tile)">
+    <rect x="148" y="104" width="216" height="304" rx="28" fill="#e2c06e"/>
+    <circle cx="256" cy="236" r="64" fill="none" stroke="#0d1117" stroke-width="20"/>
+    <rect x="182" y="228" width="148" height="16" rx="0" fill="#0d1117"/>
+    <rect x="248" y="162" width="16" height="148" rx="0" fill="#0d1117"/>
+    <rect x="204" y="344" width="104" height="20" rx="10" fill="#0d1117"/>
+  </g>
+</svg>

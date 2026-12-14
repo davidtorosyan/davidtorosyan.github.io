@@ -148,6 +148,32 @@ PROJECTS = {
         ("poly", [(408, 168), (408, 344), (296, 256)], "#fde68a"),
         ("rect", 244, 140, 268, 372, 12, "#fde68a"),
     ],
+    # passport booklet with a globe on the cover
+    "passport": [
+        ("rect", 148, 104, 364, 408, 28, "#e2c06e"),
+        ("ring", 256, 236, 64, 20, BG),
+        ("rect", 182, 228, 330, 244, 0, BG),
+        ("rect", 248, 162, 264, 310, 0, BG),
+        ("rect", 204, 344, 308, 364, 10, BG),
+    ],
+    # vinyl record: grooves, label, spindle hole
+    "groove": [
+        ("circle", 256, 256, 156, "#38bdf8"),
+        ("ring", 256, 256, 124, 10, BG),
+        ("ring", 256, 256, 94, 10, BG),
+        ("circle", 256, 256, 58, BG),
+        ("circle", 256, 256, 44, "#38bdf8"),
+        ("circle", 256, 256, 12, BG),
+    ],
+    # e-reader showing a book cover
+    "kindle-cover-screensaver": [
+        ("rect", 148, 92, 364, 420, 30, "#cbd5e1"),
+        ("rect", 174, 122, 338, 360, 8, BG),
+        ("rect", 210, 152, 302, 330, 8, "#cbd5e1"),
+        ("rect", 228, 180, 284, 192, 6, BG),
+        ("rect", 228, 204, 270, 214, 5, BG),
+        ("rect", 232, 384, 280, 394, 5, BG),
+    ],
     # magnifying glass
     "ripgrep": [
         ("ring", 228, 228, 96, 48, "#dea584"),
